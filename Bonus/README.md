@@ -16,13 +16,13 @@ The topics I selected for this project are Multithreading, First In First Out (F
 2. Modify the XV6 Operating System
    
 This was accomplished by modifying several files throughout the project. The names of the modified files and
-the modifications that occurred are present in the OS_Bonus_Script.txt document.
+the modifications that occurred are present in the OS_Bonus_Script.md document.
 
 3. Test and Compare
 
 The testing was conducted in a way that I felt was best: a test file for each Operating System to compare the changes
 in the modified version to the new version. The file paths to the test files are located below, and the results
-of the test are in OS_Bonus_Test_Cases.txt
+of the test are in OS_Bonus_Test_Cases.md
 
 Modified OS test file: xv6-riscv/user/ostest.c
 Original OS test file: xv6-riscv/original/xv6-riscv/user/ostest.c
