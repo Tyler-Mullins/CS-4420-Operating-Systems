@@ -1,13 +1,13 @@
-This is the Bonus Assignment for CS4420
+# This is the Bonus Assignment for CS4420
 
-This assignment has several requirements:
+### This assignment has several requirements:
 1. Select four topics covered throughout the semester
 2. Modify the XV6 Operating System
 3. Test and compare
 4. Use AI
 5. Record a demonstration
 -----------------------------------------------------------------
-These requirements were each met in different ways. 
+### These requirements were each met in different ways. 
 
 1. Select four topics covered throughout the semester
   
