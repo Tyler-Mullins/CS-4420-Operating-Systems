@@ -34,7 +34,9 @@ ChatGPT-6.2 was used heavily in this assignment.
 
 5. Record a demonstration
    
-The link to my YouTube channel, containing detailed video explanations of changes is linked below:
+The link to my YouTube channel, Beyond The Kernel, containing detailed video explanations of changes is linked below:
+
+https://www.youtube.com/@BeyondTheKernel/videos
 
 -----------------------------------------------------------------
 Overall, I found this project to be very interesting. I thought the idea of modifying an Operating System
