@@ -40,4 +40,8 @@ https://www.youtube.com/@BeyondTheKernel/videos
 
 -----------------------------------------------------------------
 Overall, I found this project to be very interesting. I thought the idea of modifying an Operating System
-was quite fun and this project did not disappoint.
+was quite fun and this project did not disappoint. In order to run this assignment for yourself, simply
+enter the xv6-riscv repository, then run "make clean", removing all excess files, and then run "make qemu".
+Once this is done, the operating system should boot, and you will be prompted for input. Simply run "ostest"
+and it will run the test cases. If you would like to run the original, unmodified operating system, navigate
+to xv6-riscv/original/xv6-riscv and run the same commands: "make clean", "make qemu", and "ostest".
